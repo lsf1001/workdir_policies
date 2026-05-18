@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Raw data (large CSVs — keep config/template, not raw dumps)
+data_raw/*.csv
+
+# Cleaning outputs (generated artifacts — can be regenerated)
+output/cleaning_v1*/
+output/new_files_drop_7below_*/
+output/training_data/*.csv
+
+# Memory watch logs
+*.csv
+
+# Zip archives
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local configs (if any personal overrides)
+*.local.yaml

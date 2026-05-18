@@ -1,0 +1,122 @@
+# 华为机型覆盖分析（用于补齐配置文件）
+
+- 数据源: /Users/yxb/Hermes/workdir_policies/output/cleaning_v1.0_20260513_183342/cleaned_data_merged_for_review.parquet
+- 白名单: /Users/yxb/Hermes/workdir_policies/config/huawei_official_memory_whitelist.json
+- 华为机型去重数: 243
+- 已覆盖机型数: 53
+- 未覆盖机型数: 190
+- 覆盖率(去重机型): 21.81%
+
+## 数据中最早出现的华为机型（前30）
+- 2025/10/1 | 华为 Mate 30 RS 保时捷设计 | norm=Mate 30 RS 保时捷设计 | rows=242
+- 2025/10/1 | 华为 nova Flip | norm=nova Flip | rows=1121
+- 2025/10/1 | 华为 nova 13 | norm=nova 13 | rows=889
+- 2025/10/1 | 华为 nova 10 | norm=nova 10 | rows=1107
+- 2025/10/1 | 华为 Mate 40 Pro+ (5G版) | norm=Mate 40 Pro+ | rows=155
+- 2025/10/1 | 华为 Mate 40E Pro (5G版) | norm=Mate 40E Pro | rows=286
+- 2025/10/1 | 华为 nova 9 Pro | norm=nova 9 Pro | rows=841
+- 2025/10/1 | 华为 nova 12 Pro | norm=nova 12 Pro | rows=816
+- 2025/10/1 | 华为 P50 | norm=P50 | rows=630
+- 2025/10/1 | 华为 Mate 70 RS 非凡大师 | norm=Mate 70 RS 非凡大师 | rows=1164
+- 2025/10/1 | 华为 Pura 80 pro+ | norm=Pura 80 pro+ | rows=270
+- 2025/10/1 | 华为 P50 Pro (骁龙版) | norm=P50 Pro | rows=1118
+- 2025/10/1 | 华为 P60 Pro | norm=P60 Pro | rows=709
+- 2025/10/1 | 华为 nova 14 | norm=nova 14 | rows=406
+- 2025/10/1 | 华为 P60 | norm=P60 | rows=1426
+- 2025/10/1 | 华为 Mate 50E | norm=Mate 50E | rows=403
+- 2025/10/1 | 华为 nova 10 Pro | norm=nova 10 Pro | rows=374
+- 2025/10/1 | 华为 P40 Pro+ | norm=P40 Pro+ | rows=518
+- 2025/10/1 | 华为 Mate 70 | norm=Mate 70 | rows=895
+- 2025/10/1 | 华为 Mate X5 典藏版 | norm=Mate X5 | rows=3742
+- 2025/10/1 | 华为 Mate X3 典藏版 | norm=Mate X3 | rows=215
+- 2025/10/1 | 华为 Mate 60 Pro+ | norm=Mate 60 Pro+ | rows=1633
+- 2025/10/1 | 华为 nova 7 SE (5G版) | norm=nova 7 SE | rows=943
+- 2025/10/1 | 华为 Pura 70 Pro+ | norm=Pura 70 Pro+ | rows=2206
+- 2025/10/1 | 华为 Mate 40 RS保时捷设计 (5G版) | norm=Mate 40 RS保时捷设计 | rows=617
+- 2025/10/1 | 华为 Mate 50 RS 保时捷设计 | norm=Mate 50 RS 保时捷设计 | rows=255
+- 2025/10/1 | 华为Mate XT 非凡大师 | norm=华为Mate XT 非凡大师 | rows=1063
+- 2025/10/1 | 华为 P50 E | norm=P50 E | rows=828
+- 2025/10/1 | 华为 Mate 60 Pro | norm=Mate 60 Pro | rows=12389
+- 2025/10/1 | 华为 Pura X 典藏版 | norm=Pura X | rows=678
+
+## 未覆盖机型（按样本量Top80，优先补齐）
+- rows=12389 | first=2025/10/1 | last=2026/5/9 | 华为 Mate 60 Pro | norm=Mate 60 Pro | memory_unique=6
+- rows=7419 | first=2025/10/1 | last=2026/5/4 | 华为 Mate 40 Pro (5G版) | norm=Mate 40 Pro | memory_unique=5
+- rows=3378 | first=2025/10/1 | last=2026/5/9 | 华为 Pura 70 Pro | norm=Pura 70 Pro | memory_unique=4
+- rows=3180 | first=2025/10/1 | last=2026/4/6 | 华为 Mate 30 Pro (5G版) | norm=Mate 30 Pro | memory_unique=4
+- rows=2961 | first=2025/10/1 | last=2026/5/9 | 华为 Mate 60 RS 非凡大师 | norm=Mate 60 RS 非凡大师 | memory_unique=3
+- rows=2244 | first=2025/10/11 | last=2026/4/9 | 华为 畅享 70 Pro | norm=畅享 70 Pro | memory_unique=3
+- rows=2206 | first=2025/10/1 | last=2026/5/9 | 华为 Pura 70 Pro+ | norm=Pura 70 Pro+ | memory_unique=3
+- rows=2057 | first=2025/10/1 | last=2026/4/8 | 华为 Mate 50 Pro | norm=Mate 50 Pro | memory_unique=2
+- rows=1975 | first=2025/10/2 | last=2026/5/5 | 华为 畅享 60X | norm=畅享 60X | memory_unique=3
+- rows=1964 | first=2025/10/1 | last=2026/4/28 | 华为 Mate 40E (5G版) | norm=Mate 40E | memory_unique=2
+- rows=1802 | first=2025/10/10 | last=2026/5/3 | 华为 P40 Pro | norm=P40 Pro | memory_unique=3
+- rows=1712 | first=2025/10/11 | last=2026/4/8 | 华为 P30 Pro | norm=P30 Pro | memory_unique=5
+- rows=1633 | first=2025/10/1 | last=2026/5/8 | 华为 Mate 60 Pro+ | norm=Mate 60 Pro+ | memory_unique=5
+- rows=1457 | first=2025/10/10 | last=2026/5/8 | 华为 Pura 70 Ultra | norm=Pura 70 Ultra | memory_unique=4
+- rows=1267 | first=2025/10/10 | last=2026/5/9 | 华为 nova 5 Pro | norm=nova 5 Pro | memory_unique=3
+- rows=1246 | first=2025/10/19 | last=2026/5/9 | 华为 畅享 70 | norm=畅享 70 | memory_unique=2
+- rows=1240 | first=2025/10/14 | last=2026/5/9 | 华为 nova 7 Pro (5G版) | norm=nova 7 Pro | memory_unique=2
+- rows=1164 | first=2025/10/1 | last=2026/5/9 | 华为 Mate 70 RS 非凡大师 | norm=Mate 70 RS 非凡大师 | memory_unique=2
+- rows=1121 | first=2025/10/1 | last=2026/4/9 | 华为 nova Flip | norm=nova Flip | memory_unique=3
+- rows=1118 | first=2025/10/1 | last=2026/5/6 | 华为 P50 Pro (骁龙版) | norm=P50 Pro | memory_unique=3
+- rows=1106 | first=2025/12/12 | last=2026/5/9 | 华为 Mate 80 | norm=Mate 80 | memory_unique=3
+- rows=1065 | first=2025/10/1 | last=2026/4/6 | 华为 Mate 40 Pro (4G版) | norm=Mate 40 Pro | memory_unique=4
+- rows=1063 | first=2025/10/1 | last=2026/5/8 | 华为Mate XT 非凡大师 | norm=华为Mate XT 非凡大师 | memory_unique=2
+- rows=1056 | first=2025/10/10 | last=2026/5/8 | 华为 Mate 70 Pro+ | norm=Mate 70 Pro+ | memory_unique=2
+- rows=954 | first=2025/10/1 | last=2026/4/7 | 华为 P50 Pocket | norm=P50 Pocket | memory_unique=3
+- rows=943 | first=2025/10/1 | last=2026/5/7 | 华为 nova 7 SE (5G版) | norm=nova 7 SE | memory_unique=3
+- rows=891 | first=2025/10/11 | last=2026/5/7 | 华为 畅享 80 | norm=畅享 80 | memory_unique=3
+- rows=848 | first=2025/10/11 | last=2026/5/9 | 华为 Mate 70 Pro | norm=Mate 70 Pro | memory_unique=5
+- rows=841 | first=2025/10/1 | last=2026/4/6 | 华为 nova 9 Pro | norm=nova 9 Pro | memory_unique=2
+- rows=828 | first=2025/10/1 | last=2026/4/9 | 华为 P50 E | norm=P50 E | memory_unique=2
+- rows=816 | first=2025/10/1 | last=2026/5/4 | 华为 nova 12 Pro | norm=nova 12 Pro | memory_unique=3
+- rows=766 | first=2025/10/17 | last=2026/5/9 | 华为 pura 80 | norm=pura 80 | memory_unique=3
+- rows=763 | first=2025/10/12 | last=2026/4/8 | 华为 nova 8 Pro (5G版) | norm=nova 8 Pro | memory_unique=2
+- rows=709 | first=2025/10/1 | last=2026/4/9 | 华为 P60 Pro | norm=P60 Pro | memory_unique=3
+- rows=705 | first=2025/10/1 | last=2026/5/6 | 华为 nova 10 SE | norm=nova 10 SE | memory_unique=3
+- rows=688 | first=2025/10/1 | last=2026/4/3 | 华为 P50 Pro (麒麟版) | norm=P50 Pro | memory_unique=3
+- rows=666 | first=2025/12/14 | last=2026/4/8 | 华为 Mate X7 典藏版 | norm=Mate X7 | memory_unique=3
+- rows=661 | first=2025/10/10 | last=2026/4/28 | 华为 P20 Pro | norm=P20 Pro | memory_unique=5
+- rows=638 | first=2025/10/16 | last=2026/5/6 | 华为 畅享 70S | norm=畅享 70S | memory_unique=2
+- rows=617 | first=2025/10/1 | last=2026/5/2 | 华为 Mate 40 RS保时捷设计 (5G版) | norm=Mate 40 RS保时捷设计 | memory_unique=3
+- rows=599 | first=2026-02-01 | last=2026/5/9 | 华为 Mate 80 RS 非凡大师 | norm=Mate 80 RS 非凡大师 | memory_unique=2
+- rows=586 | first=2025/10/13 | last=2026/4/3 | 华为 畅享 50 | norm=畅享 50 | memory_unique=3
+- rows=585 | first=2025/12/13 | last=2026/5/9 | 华为 Mate 80 Pro Max | norm=Mate 80 Pro Max | memory_unique=2
+- rows=536 | first=2025/10/11 | last=2026/5/9 | 华为 Pura 80 Pro | norm=Pura 80 Pro | memory_unique=5
+- rows=527 | first=2025/10/13 | last=2026/4/9 | 华为 nova 5i | norm=nova 5i | memory_unique=4
+- rows=525 | first=2025/10/1 | last=2026/5/6 | 华为 Nova 11 SE | norm=Nova 11 SE | memory_unique=2
+- rows=524 | first=2025/10/12 | last=2026/4/26 | 华为 畅享20 Pro | norm=畅享20 Pro | memory_unique=2
+- rows=523 | first=2025/10/10 | last=2026/4/27 | 华为 Mate 20 Pro UD (屏幕指纹版) | norm=Mate 20 Pro UD | memory_unique=3
+- rows=518 | first=2025/10/1 | last=2026/4/28 | 华为 P40 Pro+ | norm=P40 Pro+ | memory_unique=2
+- rows=499 | first=2025/10/29 | last=2026/4/9 | 华为 畅享 70X | norm=畅享 70X | memory_unique=3
+- rows=487 | first=2025/10/1 | last=2026/4/8 | 华为 Mate 30 Pro (4G版) | norm=Mate 30 Pro | memory_unique=3
+- rows=484 | first=2025/12/14 | last=2026/5/7 | 华为 Mate XTs 非凡大师 | norm=Mate XTs 非凡大师 | memory_unique=3
+- rows=482 | first=2025/10/12 | last=2026/5/8 | 华为 畅享 60 | norm=畅享 60 | memory_unique=2
+- rows=472 | first=2025/10/1 | last=2026/3/8 | 华为 Mate 30E Pro (5G版) | norm=Mate 30E Pro | memory_unique=2
+- rows=437 | first=2025/10/9 | last=2026/4/6 | 华为 Mate 60 Pro 乐臻版 | norm=Mate 60 Pro 乐臻版 | memory_unique=1
+- rows=437 | first=2025/12/29 | last=2026/3/9 | 华为 畅享10 Plus | norm=畅享10 Plus | memory_unique=3
+- rows=408 | first=2025/10/16 | last=2026/4/9 | 华为 畅享 50 pro | norm=畅享 50 pro | memory_unique=3
+- rows=406 | first=2025/10/1 | last=2026/5/9 | 华为 nova 14 | norm=nova 14 | memory_unique=2
+- rows=403 | first=2025/10/1 | last=2026/4/9 | 华为 Mate 50E | norm=Mate 50E | memory_unique=2
+- rows=400 | first=2025/10/25 | last=2026/5/5 | 华为 畅享 70x 活力版 | norm=畅享 70x 活力版 | memory_unique=3
+- rows=388 | first=2025/12/13 | last=2026/5/9 | 华为 Mate 80 Pro | norm=Mate 80 Pro | memory_unique=4
+- rows=377 | first=2025/12/15 | last=2026/5/8 | 华为 Mate X7 | norm=Mate X7 | memory_unique=2
+- rows=374 | first=2025/10/1 | last=2026/4/9 | 华为 nova 10 Pro | norm=nova 10 Pro | memory_unique=2
+- rows=368 | first=2025/10/16 | last=2026/4/25 | 华为 Mate 20 X | norm=Mate 20 X | memory_unique=3
+- rows=351 | first=2025/10/10 | last=2026/4/5 | 华为 Mate 10 Pro | norm=Mate 10 Pro | memory_unique=3
+- rows=351 | first=2025/10/11 | last=2026/5/10 | 华为 nova 12 Ultra | norm=nova 12 Ultra | memory_unique=2
+- rows=347 | first=2025/10/24 | last=2026/5/8 | 华为 nova 13 Pro | norm=nova 13 Pro | memory_unique=3
+- rows=345 | first=2025/10/7 | last=2026/4/27 | 华为 畅享 20 SE | norm=畅享 20 SE | memory_unique=2
+- rows=344 | first=2025/10/12 | last=2026/4/28 | 华为 nova 9 SE | norm=nova 9 SE | memory_unique=2
+- rows=318 | first=2025/10/11 | last=2026/4/27 | 华为 Mate 40E (4G版) | norm=Mate 40E | memory_unique=2
+- rows=310 | first=2025/11/15 | last=2026/5/9 | 华为 Mate 70 Air | norm=Mate 70 Air | memory_unique=4
+- rows=307 | first=2025/10/15 | last=2026/5/7 | 华为 Mate 70 Pro 优享版 | norm=Mate 70 Pro 优享版 | memory_unique=3
+- rows=287 | first=2025/10/12 | last=2026/4/9 | 华为 畅享 60 Pro | norm=畅享 60 Pro | memory_unique=3
+- rows=286 | first=2025/10/1 | last=2026/4/24 | 华为 Mate 40E Pro (5G版) | norm=Mate 40E Pro | memory_unique=2
+- rows=284 | first=2025/11/27 | last=2026/3/17 | 华为 畅享9 Plus | norm=畅享9 Plus | memory_unique=4
+- rows=275 | first=2025/12/1 | last=2026/3/9 | 华为 畅享10 | norm=畅享10 | memory_unique=5
+- rows=271 | first=2025/11/22 | last=2026/4/26 | 华为 畅享9 | norm=畅享9 | memory_unique=3
+- rows=270 | first=2025/10/1 | last=2026/5/8 | 华为 Pura 80 pro+ | norm=Pura 80 pro+ | memory_unique=3
+- rows=269 | first=2025/10/10 | last=2026/4/4 | 华为 nova 5i Pro | norm=nova 5i Pro | memory_unique=4
+- rows=269 | first=2025/10/13 | last=2026/4/6 | 华为 Mate 20 Pro (无屏幕指纹版) | norm=Mate 20 Pro | memory_unique=3

@@ -1,0 +1,323 @@
+{
+  "_comment": "华为机型官方/高可信静态内存白名单（用于校验memory字段）",
+  "_source_profile": "/Users/yxb/Hermes/workdir_policies/config/huawei_product_profile.json",
+  "_memory_format": "RAM+ROM, e.g. 8G+256GB",
+  "_last_updated": "2026-05-13",
+  "models": {
+    "Mate 9": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "8G+64GB",
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 3
+    },
+    "Mate 10": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "8G+64GB",
+        "8G+128GB"
+      ],
+      "option_count": 2
+    },
+    "Mate 20": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "8G+64GB",
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 3
+    },
+    "Mate 30": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 2
+    },
+    "Mate 40": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 2
+    },
+    "Mate 50": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "option_count": 3
+    },
+    "Mate 60": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "12G+256GB",
+        "12G+512GB",
+        "12G+1TB"
+      ],
+      "option_count": 3
+    },
+    "Mate 70": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "12G+256GB",
+        "12G+512GB",
+        "12G+1TB"
+      ],
+      "option_count": 3
+    },
+    "Mate X": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "8G+512GB"
+      ],
+      "option_count": 1
+    },
+    "Mate X2": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "option_count": 2
+    },
+    "Mate X3": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "12G+256GB",
+        "12G+512GB"
+      ],
+      "option_count": 2
+    },
+    "Mate X5": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "12G+256GB",
+        "12G+512GB",
+        "12G+1TB"
+      ],
+      "option_count": 3
+    },
+    "Mate X6": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "12G+256GB",
+        "12G+512GB"
+      ],
+      "option_count": 2
+    },
+    "Mate Xs": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "option_count": 2
+    },
+    "Mate Xs 2": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "option_count": 2
+    },
+    "Mate XT 非凡大师": {
+      "series": "Mate系列",
+      "official_memory_options": [
+        "16G+512GB",
+        "16G+1TB"
+      ],
+      "option_count": 2
+    },
+    "P10": {
+      "series": "P系列",
+      "official_memory_options": [
+        "4G+64GB",
+        "4G+128GB"
+      ],
+      "option_count": 2
+    },
+    "P20": {
+      "series": "P系列",
+      "official_memory_options": [
+        "6G+64GB",
+        "6G+128GB"
+      ],
+      "option_count": 2
+    },
+    "P30": {
+      "series": "P系列",
+      "official_memory_options": [
+        "8G+64GB",
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 3
+    },
+    "P40": {
+      "series": "P系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "option_count": 3
+    },
+    "P50": {
+      "series": "P系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 2
+    },
+    "P60": {
+      "series": "P系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "option_count": 3
+    },
+    "Pura 70": {
+      "series": "Pura系列",
+      "official_memory_options": [
+        "12G+256GB",
+        "12G+512GB",
+        "12G+1TB"
+      ],
+      "option_count": 3
+    },
+    "Pura X": {
+      "series": "Pura系列",
+      "official_memory_options": [
+        "12G+256GB",
+        "12G+512GB"
+      ],
+      "option_count": 2
+    },
+    "nova 2": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "4G+64GB",
+        "4G+128GB"
+      ],
+      "option_count": 2
+    },
+    "nova 3": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "6G+64GB",
+        "6G+128GB"
+      ],
+      "option_count": 2
+    },
+    "nova 4": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 2
+    },
+    "nova 5": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 2
+    },
+    "nova 6": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 2
+    },
+    "nova 7": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 2
+    },
+    "nova 8": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 2
+    },
+    "nova 9": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 2
+    },
+    "nova 10": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 2
+    },
+    "nova 11": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "option_count": 3
+    },
+    "nova 12": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "option_count": 2
+    },
+    "nova 13": {
+      "series": "nova系列",
+      "official_memory_options": [
+        "12G+256GB",
+        "12G+512GB"
+      ],
+      "option_count": 2
+    },
+    "Pocket S": {
+      "series": "Pocket系列",
+      "official_memory_options": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "option_count": 2
+    },
+    "Pocket 2": {
+      "series": "Pocket系列",
+      "official_memory_options": [
+        "12G+256GB",
+        "12G+512GB"
+      ],
+      "option_count": 2
+    }
+  },
+  "_model_count": 38
+}

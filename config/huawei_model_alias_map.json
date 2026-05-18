@@ -1,0 +1,7 @@
+{
+  "_comment": "华为机型别名映射（用于把数据中的机型名归一到官方配置机型名）",
+  "_generated_from": "/Users/yxb/Hermes/workdir_policies/output/cleaning_v1.0_20260513_183342/cleaned_data_merged_for_review.parquet",
+  "_target_whitelist": "/Users/yxb/Hermes/workdir_policies/config/huawei_official_memory_whitelist.json",
+  "_alias_count": 0,
+  "aliases": {}
+}

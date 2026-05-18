@@ -1,0 +1,1522 @@
+[
+  {
+    "product_name": "华为 Mate 60 Pro",
+    "model_norm": "Mate 60 Pro",
+    "rows": 12389,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/9",
+    "memory_unique": 6
+  },
+  {
+    "product_name": "华为 Mate 40 Pro (5G版)",
+    "model_norm": "Mate 40 Pro",
+    "rows": 7419,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/4",
+    "memory_unique": 5
+  },
+  {
+    "product_name": "华为 Pura 70 Pro",
+    "model_norm": "Pura 70 Pro",
+    "rows": 3378,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/9",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 Mate 30 Pro (5G版)",
+    "model_norm": "Mate 30 Pro",
+    "rows": 3180,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/6",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 Mate 60 RS 非凡大师",
+    "model_norm": "Mate 60 RS 非凡大师",
+    "rows": 2961,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 70 Pro",
+    "model_norm": "畅享 70 Pro",
+    "rows": 2244,
+    "first_seen": "2025/10/11",
+    "last_seen": "2026/4/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Pura 70 Pro+",
+    "model_norm": "Pura 70 Pro+",
+    "rows": 2206,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 50 Pro",
+    "model_norm": "Mate 50 Pro",
+    "rows": 2057,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/8",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 畅享 60X",
+    "model_norm": "畅享 60X",
+    "rows": 1975,
+    "first_seen": "2025/10/2",
+    "last_seen": "2026/5/5",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 40E (5G版)",
+    "model_norm": "Mate 40E",
+    "rows": 1964,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/28",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 P40 Pro",
+    "model_norm": "P40 Pro",
+    "rows": 1802,
+    "first_seen": "2025/10/10",
+    "last_seen": "2026/5/3",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 P30 Pro",
+    "model_norm": "P30 Pro",
+    "rows": 1712,
+    "first_seen": "2025/10/11",
+    "last_seen": "2026/4/8",
+    "memory_unique": 5
+  },
+  {
+    "product_name": "华为 Mate 60 Pro+",
+    "model_norm": "Mate 60 Pro+",
+    "rows": 1633,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/8",
+    "memory_unique": 5
+  },
+  {
+    "product_name": "华为 Pura 70 Ultra",
+    "model_norm": "Pura 70 Ultra",
+    "rows": 1457,
+    "first_seen": "2025/10/10",
+    "last_seen": "2026/5/8",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 nova 5 Pro",
+    "model_norm": "nova 5 Pro",
+    "rows": 1267,
+    "first_seen": "2025/10/10",
+    "last_seen": "2026/5/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 70",
+    "model_norm": "畅享 70",
+    "rows": 1246,
+    "first_seen": "2025/10/19",
+    "last_seen": "2026/5/9",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 7 Pro (5G版)",
+    "model_norm": "nova 7 Pro",
+    "rows": 1240,
+    "first_seen": "2025/10/14",
+    "last_seen": "2026/5/9",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 70 RS 非凡大师",
+    "model_norm": "Mate 70 RS 非凡大师",
+    "rows": 1164,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/9",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova Flip",
+    "model_norm": "nova Flip",
+    "rows": 1121,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 P50 Pro (骁龙版)",
+    "model_norm": "P50 Pro",
+    "rows": 1118,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/6",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 80",
+    "model_norm": "Mate 80",
+    "rows": 1106,
+    "first_seen": "2025/12/12",
+    "last_seen": "2026/5/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 40 Pro (4G版)",
+    "model_norm": "Mate 40 Pro",
+    "rows": 1065,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/6",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为Mate XT 非凡大师",
+    "model_norm": "华为Mate XT 非凡大师",
+    "rows": 1063,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/8",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 70 Pro+",
+    "model_norm": "Mate 70 Pro+",
+    "rows": 1056,
+    "first_seen": "2025/10/10",
+    "last_seen": "2026/5/8",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 P50 Pocket",
+    "model_norm": "P50 Pocket",
+    "rows": 954,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/7",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 nova 7 SE (5G版)",
+    "model_norm": "nova 7 SE",
+    "rows": 943,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/7",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 80",
+    "model_norm": "畅享 80",
+    "rows": 891,
+    "first_seen": "2025/10/11",
+    "last_seen": "2026/5/7",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 70 Pro",
+    "model_norm": "Mate 70 Pro",
+    "rows": 848,
+    "first_seen": "2025/10/11",
+    "last_seen": "2026/5/9",
+    "memory_unique": 5
+  },
+  {
+    "product_name": "华为 nova 9 Pro",
+    "model_norm": "nova 9 Pro",
+    "rows": 841,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/6",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 P50 E",
+    "model_norm": "P50 E",
+    "rows": 828,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/9",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 12 Pro",
+    "model_norm": "nova 12 Pro",
+    "rows": 816,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/4",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 pura 80",
+    "model_norm": "pura 80",
+    "rows": 766,
+    "first_seen": "2025/10/17",
+    "last_seen": "2026/5/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 nova 8 Pro (5G版)",
+    "model_norm": "nova 8 Pro",
+    "rows": 763,
+    "first_seen": "2025/10/12",
+    "last_seen": "2026/4/8",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 P60 Pro",
+    "model_norm": "P60 Pro",
+    "rows": 709,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 nova 10 SE",
+    "model_norm": "nova 10 SE",
+    "rows": 705,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/6",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 P50 Pro (麒麟版)",
+    "model_norm": "P50 Pro",
+    "rows": 688,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/3",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate X7 典藏版",
+    "model_norm": "Mate X7",
+    "rows": 666,
+    "first_seen": "2025/12/14",
+    "last_seen": "2026/4/8",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 P20 Pro",
+    "model_norm": "P20 Pro",
+    "rows": 661,
+    "first_seen": "2025/10/10",
+    "last_seen": "2026/4/28",
+    "memory_unique": 5
+  },
+  {
+    "product_name": "华为 畅享 70S",
+    "model_norm": "畅享 70S",
+    "rows": 638,
+    "first_seen": "2025/10/16",
+    "last_seen": "2026/5/6",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 40 RS保时捷设计 (5G版)",
+    "model_norm": "Mate 40 RS保时捷设计",
+    "rows": 617,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/2",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 80 RS 非凡大师",
+    "model_norm": "Mate 80 RS 非凡大师",
+    "rows": 599,
+    "first_seen": "2026-02-01",
+    "last_seen": "2026/5/9",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 畅享 50",
+    "model_norm": "畅享 50",
+    "rows": 586,
+    "first_seen": "2025/10/13",
+    "last_seen": "2026/4/3",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 80 Pro Max",
+    "model_norm": "Mate 80 Pro Max",
+    "rows": 585,
+    "first_seen": "2025/12/13",
+    "last_seen": "2026/5/9",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Pura 80 Pro",
+    "model_norm": "Pura 80 Pro",
+    "rows": 536,
+    "first_seen": "2025/10/11",
+    "last_seen": "2026/5/9",
+    "memory_unique": 5
+  },
+  {
+    "product_name": "华为 nova 5i",
+    "model_norm": "nova 5i",
+    "rows": 527,
+    "first_seen": "2025/10/13",
+    "last_seen": "2026/4/9",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 Nova 11 SE",
+    "model_norm": "Nova 11 SE",
+    "rows": 525,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/6",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 畅享20 Pro",
+    "model_norm": "畅享20 Pro",
+    "rows": 524,
+    "first_seen": "2025/10/12",
+    "last_seen": "2026/4/26",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 20 Pro UD (屏幕指纹版)",
+    "model_norm": "Mate 20 Pro UD",
+    "rows": 523,
+    "first_seen": "2025/10/10",
+    "last_seen": "2026/4/27",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 P40 Pro+",
+    "model_norm": "P40 Pro+",
+    "rows": 518,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/28",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 畅享 70X",
+    "model_norm": "畅享 70X",
+    "rows": 499,
+    "first_seen": "2025/10/29",
+    "last_seen": "2026/4/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 30 Pro (4G版)",
+    "model_norm": "Mate 30 Pro",
+    "rows": 487,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/8",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate XTs 非凡大师",
+    "model_norm": "Mate XTs 非凡大师",
+    "rows": 484,
+    "first_seen": "2025/12/14",
+    "last_seen": "2026/5/7",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 60",
+    "model_norm": "畅享 60",
+    "rows": 482,
+    "first_seen": "2025/10/12",
+    "last_seen": "2026/5/8",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 30E Pro (5G版)",
+    "model_norm": "Mate 30E Pro",
+    "rows": 472,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/3/8",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 60 Pro 乐臻版",
+    "model_norm": "Mate 60 Pro 乐臻版",
+    "rows": 437,
+    "first_seen": "2025/10/9",
+    "last_seen": "2026/4/6",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 畅享10 Plus",
+    "model_norm": "畅享10 Plus",
+    "rows": 437,
+    "first_seen": "2025/12/29",
+    "last_seen": "2026/3/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 50 pro",
+    "model_norm": "畅享 50 pro",
+    "rows": 408,
+    "first_seen": "2025/10/16",
+    "last_seen": "2026/4/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 nova 14",
+    "model_norm": "nova 14",
+    "rows": 406,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/9",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 50E",
+    "model_norm": "Mate 50E",
+    "rows": 403,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/9",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 畅享 70x 活力版",
+    "model_norm": "畅享 70x 活力版",
+    "rows": 400,
+    "first_seen": "2025/10/25",
+    "last_seen": "2026/5/5",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 80 Pro",
+    "model_norm": "Mate 80 Pro",
+    "rows": 388,
+    "first_seen": "2025/12/13",
+    "last_seen": "2026/5/9",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 Mate X7",
+    "model_norm": "Mate X7",
+    "rows": 377,
+    "first_seen": "2025/12/15",
+    "last_seen": "2026/5/8",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 10 Pro",
+    "model_norm": "nova 10 Pro",
+    "rows": 374,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/9",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 20 X",
+    "model_norm": "Mate 20 X",
+    "rows": 368,
+    "first_seen": "2025/10/16",
+    "last_seen": "2026/4/25",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 10 Pro",
+    "model_norm": "Mate 10 Pro",
+    "rows": 351,
+    "first_seen": "2025/10/10",
+    "last_seen": "2026/4/5",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 nova 12 Ultra",
+    "model_norm": "nova 12 Ultra",
+    "rows": 351,
+    "first_seen": "2025/10/11",
+    "last_seen": "2026/5/10",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 13 Pro",
+    "model_norm": "nova 13 Pro",
+    "rows": 347,
+    "first_seen": "2025/10/24",
+    "last_seen": "2026/5/8",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 20 SE",
+    "model_norm": "畅享 20 SE",
+    "rows": 345,
+    "first_seen": "2025/10/7",
+    "last_seen": "2026/4/27",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 9 SE",
+    "model_norm": "nova 9 SE",
+    "rows": 344,
+    "first_seen": "2025/10/12",
+    "last_seen": "2026/4/28",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 40E (4G版)",
+    "model_norm": "Mate 40E",
+    "rows": 318,
+    "first_seen": "2025/10/11",
+    "last_seen": "2026/4/27",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 70 Air",
+    "model_norm": "Mate 70 Air",
+    "rows": 310,
+    "first_seen": "2025/11/15",
+    "last_seen": "2026/5/9",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 Mate 70 Pro 优享版",
+    "model_norm": "Mate 70 Pro 优享版",
+    "rows": 307,
+    "first_seen": "2025/10/15",
+    "last_seen": "2026/5/7",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 60 Pro",
+    "model_norm": "畅享 60 Pro",
+    "rows": 287,
+    "first_seen": "2025/10/12",
+    "last_seen": "2026/4/9",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 40E Pro (5G版)",
+    "model_norm": "Mate 40E Pro",
+    "rows": 286,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/24",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 畅享9 Plus",
+    "model_norm": "畅享9 Plus",
+    "rows": 284,
+    "first_seen": "2025/11/27",
+    "last_seen": "2026/3/17",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 畅享10",
+    "model_norm": "畅享10",
+    "rows": 275,
+    "first_seen": "2025/12/1",
+    "last_seen": "2026/3/9",
+    "memory_unique": 5
+  },
+  {
+    "product_name": "华为 畅享9",
+    "model_norm": "畅享9",
+    "rows": 271,
+    "first_seen": "2025/11/22",
+    "last_seen": "2026/4/26",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Pura 80 pro+",
+    "model_norm": "Pura 80 pro+",
+    "rows": 270,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/8",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 nova 5i Pro",
+    "model_norm": "nova 5i Pro",
+    "rows": 269,
+    "first_seen": "2025/10/10",
+    "last_seen": "2026/4/4",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 Mate 20 Pro (无屏幕指纹版)",
+    "model_norm": "Mate 20 Pro",
+    "rows": 269,
+    "first_seen": "2025/10/13",
+    "last_seen": "2026/4/6",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 nova 6 SE",
+    "model_norm": "nova 6 SE",
+    "rows": 261,
+    "first_seen": "2025/10/10",
+    "last_seen": "2026/4/8",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 Mate 50 RS 保时捷设计",
+    "model_norm": "Mate 50 RS 保时捷设计",
+    "rows": 255,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/7",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 nova 15",
+    "model_norm": "nova 15",
+    "rows": 249,
+    "first_seen": "2026-02-02",
+    "last_seen": "2026/5/8",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 30 RS 保时捷设计",
+    "model_norm": "Mate 30 RS 保时捷设计",
+    "rows": 242,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/6",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 畅享20 Plus",
+    "model_norm": "畅享20 Plus",
+    "rows": 223,
+    "first_seen": "2025/10/13",
+    "last_seen": "2026/2/5",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 40 RS保时捷设计 (典藏版)",
+    "model_norm": "Mate 40 RS保时捷设计",
+    "rows": 213,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/5/1",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 nova 4e",
+    "model_norm": "nova 4e",
+    "rows": 211,
+    "first_seen": "2025/5/11",
+    "last_seen": "2026/5/8",
+    "memory_unique": 5
+  },
+  {
+    "product_name": "华为 Mate 40 RS 保时捷设计",
+    "model_norm": "Mate 40 RS 保时捷设计",
+    "rows": 209,
+    "first_seen": "2025/12/20",
+    "last_seen": "2026/5/7",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 50z",
+    "model_norm": "畅享 50z",
+    "rows": 205,
+    "first_seen": "2025/10/17",
+    "last_seen": "2026/4/3",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 畅享20 (5G版)",
+    "model_norm": "畅享20",
+    "rows": 202,
+    "first_seen": "2025/5/17",
+    "last_seen": "2026-04-29",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 90 Pro Max",
+    "model_norm": "畅享 90 Pro Max",
+    "rows": 199,
+    "first_seen": "2026-03-29",
+    "last_seen": "2026/5/9",
+    "memory_unique": 5
+  },
+  {
+    "product_name": "华为 nova 2s",
+    "model_norm": "nova 2s",
+    "rows": 194,
+    "first_seen": "2025/5/5",
+    "last_seen": "2026-04-30",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 nova 14 Pro",
+    "model_norm": "nova 14 Pro",
+    "rows": 191,
+    "first_seen": "2025/10/10",
+    "last_seen": "2026/5/8",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 畅享10S",
+    "model_norm": "畅享10S",
+    "rows": 187,
+    "first_seen": "2025/10/13",
+    "last_seen": "2026/3/9",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 nova 11 Pro",
+    "model_norm": "nova 11 Pro",
+    "rows": 183,
+    "first_seen": "2025/10/23",
+    "last_seen": "2026/4/7",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 8 SE (5G标配版)",
+    "model_norm": "nova 8 SE",
+    "rows": 172,
+    "first_seen": "2025/10/12",
+    "last_seen": "2026/5/2",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 畅享 70X 尊享版",
+    "model_norm": "畅享 70X 尊享版",
+    "rows": 169,
+    "first_seen": "2026-02-03",
+    "last_seen": "2026/4/7",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 畅享10e",
+    "model_norm": "畅享10e",
+    "rows": 166,
+    "first_seen": "2026-02-02",
+    "last_seen": "2026/3/9",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 畅享 MAX",
+    "model_norm": "畅享 MAX",
+    "rows": 158,
+    "first_seen": "2025/5/4",
+    "last_seen": "2026-04-30",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 P10 Plus",
+    "model_norm": "P10 Plus",
+    "rows": 158,
+    "first_seen": "2025/7/8",
+    "last_seen": "2026-04-30",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 40 Pro+ (5G版)",
+    "model_norm": "Mate 40 Pro+",
+    "rows": 155,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/3/5",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 P60 Art",
+    "model_norm": "P60 Art",
+    "rows": 150,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/13",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 15 Pro",
+    "model_norm": "nova 15 Pro",
+    "rows": 150,
+    "first_seen": "2026-02-01",
+    "last_seen": "2026/5/5",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova Flip S",
+    "model_norm": "nova Flip S",
+    "rows": 149,
+    "first_seen": "2025/11/26",
+    "last_seen": "2026/5/8",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 8 SE (4G版)",
+    "model_norm": "nova 8 SE",
+    "rows": 149,
+    "first_seen": "2025/5/11",
+    "last_seen": "2026-04-30",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 nova 10z",
+    "model_norm": "nova 10z",
+    "rows": 143,
+    "first_seen": "2025/10/1",
+    "last_seen": "2026/4/2",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 畅享20e",
+    "model_norm": "畅享20e",
+    "rows": 142,
+    "first_seen": "2025/10/22",
+    "last_seen": "2026/3/8",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 70z",
+    "model_norm": "畅享 70z",
+    "rows": 140,
+    "first_seen": "2025/10/19",
+    "last_seen": "2026/4/7",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为Pura 80 ultra",
+    "model_norm": "华为Pura 80 ultra",
+    "rows": 133,
+    "first_seen": "2025/11/12",
+    "last_seen": "2026/5/8",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 3i",
+    "model_norm": "nova 3i",
+    "rows": 125,
+    "first_seen": "2025/5/15",
+    "last_seen": "2026-04-30",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 nova 14 Ultra",
+    "model_norm": "nova 14 Ultra",
+    "rows": 121,
+    "first_seen": "2025/10/10",
+    "last_seen": "2026/5/2",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Mate 20 X (5G版)",
+    "model_norm": "Mate 20 X",
+    "rows": 105,
+    "first_seen": "2025/10/20",
+    "last_seen": "2026/3/3",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 nova 15 Ultra",
+    "model_norm": "nova 15 Ultra",
+    "rows": 103,
+    "first_seen": "2026-02-01",
+    "last_seen": "2026/5/7",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 nova 8 Pro (4G版)",
+    "model_norm": "nova 8 Pro",
+    "rows": 99,
+    "first_seen": "2025/10/18",
+    "last_seen": "2026/4/26",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 3e",
+    "model_norm": "nova 3e",
+    "rows": 85,
+    "first_seen": "2025/5/11",
+    "last_seen": "2026/4/30",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 5z",
+    "model_norm": "nova 5z",
+    "rows": 84,
+    "first_seen": "2025/10/13",
+    "last_seen": "2026-04-29",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 2 Plus",
+    "model_norm": "nova 2 Plus",
+    "rows": 84,
+    "first_seen": "2025/11/30",
+    "last_seen": "2026-04-30",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 7 SE 5G (乐活版)",
+    "model_norm": "nova 7 SE 5G",
+    "rows": 82,
+    "first_seen": "2025/10/25",
+    "last_seen": "2026/4/20",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 畅享Z",
+    "model_norm": "畅享Z",
+    "rows": 75,
+    "first_seen": "2025/11/2",
+    "last_seen": "2026/4/28",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 9S",
+    "model_norm": "畅享 9S",
+    "rows": 73,
+    "first_seen": "2026-02-01",
+    "last_seen": "2026-04-30",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 nova 4 低配版",
+    "model_norm": "nova 4 低配版",
+    "rows": 72,
+    "first_seen": "2025/11/8",
+    "last_seen": "2026/3/17",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 麦芒9 (5G版)",
+    "model_norm": "麦芒9",
+    "rows": 70,
+    "first_seen": "2026-02-01",
+    "last_seen": "2026/3/15",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 P9 Plus",
+    "model_norm": "P9 Plus",
+    "rows": 68,
+    "first_seen": "2026-02-01",
+    "last_seen": "2026-04-30",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova14 活力版",
+    "model_norm": "nova14 活力版",
+    "rows": 65,
+    "first_seen": "2025/11/5",
+    "last_seen": "2026/4/29",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova",
+    "model_norm": "nova",
+    "rows": 64,
+    "first_seen": "2025/5/30",
+    "last_seen": "2026/4/29",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 P9",
+    "model_norm": "P9",
+    "rows": 62,
+    "first_seen": "2026-02-03",
+    "last_seen": "2026-04-30",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 nova 7 SE 活力版 (5G版)",
+    "model_norm": "nova 7 SE 活力版",
+    "rows": 58,
+    "first_seen": "2025/11/30",
+    "last_seen": "2026/4/9",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 畅享8 Plus",
+    "model_norm": "畅享8 Plus",
+    "rows": 57,
+    "first_seen": "2026-02-02",
+    "last_seen": "2026-04-30",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享8",
+    "model_norm": "畅享8",
+    "rows": 55,
+    "first_seen": "2026-02-02",
+    "last_seen": "2026-04-30",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Pocket 2 优享版",
+    "model_norm": "Pocket 2 优享版",
+    "rows": 51,
+    "first_seen": "2025/11/17",
+    "last_seen": "2026/4/6",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 10 青春版",
+    "model_norm": "nova 10 青春版",
+    "rows": 48,
+    "first_seen": "2025/11/23",
+    "last_seen": "2026/4/15",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 11 Ultra",
+    "model_norm": "nova 11 Ultra",
+    "rows": 46,
+    "first_seen": "2025/10/20",
+    "last_seen": "2026/4/16",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 Mate 9 Pro",
+    "model_norm": "Mate 9 Pro",
+    "rows": 40,
+    "first_seen": "2026-02-01",
+    "last_seen": "2026-04-30",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 8",
+    "model_norm": "Mate 8",
+    "rows": 40,
+    "first_seen": "2026-02-03",
+    "last_seen": "2026-04-29",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 nova 8 SE (活力版)",
+    "model_norm": "nova 8 SE",
+    "rows": 38,
+    "first_seen": "2025/10/25",
+    "last_seen": "2026-04-30",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 Pura X Max 典藏版",
+    "model_norm": "Pura X Max",
+    "rows": 37,
+    "first_seen": "2026-04-25",
+    "last_seen": "2026/5/9",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 20 RS 保时捷版设计",
+    "model_norm": "Mate 20 RS 保时捷版设计",
+    "rows": 35,
+    "first_seen": "2026-02-02",
+    "last_seen": "2026-04-28",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 麦芒8",
+    "model_norm": "麦芒8",
+    "rows": 34,
+    "first_seen": "2025/5/11",
+    "last_seen": "2026/1/14",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 麦芒5",
+    "model_norm": "麦芒5",
+    "rows": 34,
+    "first_seen": "2026-02-08",
+    "last_seen": "2026-04-27",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 90 Plus",
+    "model_norm": "畅享 90 Plus",
+    "rows": 34,
+    "first_seen": "2026-03-27",
+    "last_seen": "2026/5/5",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 Pura 70乐臻版",
+    "model_norm": "Pura 70乐臻版",
+    "rows": 33,
+    "first_seen": "2025/10/15",
+    "last_seen": "2026/4/9",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 麦芒 7",
+    "model_norm": "麦芒 7",
+    "rows": 33,
+    "first_seen": "2026-02-01",
+    "last_seen": "2026-04-30",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 畅享7 Plus",
+    "model_norm": "畅享7 Plus",
+    "rows": 32,
+    "first_seen": "2026-02-12",
+    "last_seen": "2026-04-30",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享 9e",
+    "model_norm": "畅享 9e",
+    "rows": 29,
+    "first_seen": "2026-02-04",
+    "last_seen": "2026-04-30",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 Pura X Max",
+    "model_norm": "Pura X Max",
+    "rows": 29,
+    "first_seen": "2026-04-25",
+    "last_seen": "2026/5/3",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 nova 12 Ultra（星耀版）",
+    "model_norm": "nova 12 Ultra",
+    "rows": 26,
+    "first_seen": "2025/10/20",
+    "last_seen": "2026/3/23",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 nova (青春版)",
+    "model_norm": "nova",
+    "rows": 26,
+    "first_seen": "2026-03-02",
+    "last_seen": "2026-04-28",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 Mate 10 保时捷设计",
+    "model_norm": "Mate 10 保时捷设计",
+    "rows": 20,
+    "first_seen": "2026-02-03",
+    "last_seen": "2026-04-25",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 Mate 70 pro+（先锋版）",
+    "model_norm": "Mate 70 pro+",
+    "rows": 18,
+    "first_seen": "2025/12/12",
+    "last_seen": "2026-04-29",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 7 5G（星耀版）",
+    "model_norm": "nova 7 5G",
+    "rows": 18,
+    "first_seen": "2025/5/2",
+    "last_seen": "2026/4/13",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Pocket 2 艺术定制版",
+    "model_norm": "Pocket 2 艺术定制版",
+    "rows": 17,
+    "first_seen": "2026-02-03",
+    "last_seen": "2026/5/7",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 60 乐臻版",
+    "model_norm": "Mate 60 乐臻版",
+    "rows": 16,
+    "first_seen": "2025/11/23",
+    "last_seen": "2026/1/8",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 Mate",
+    "model_norm": "Mate",
+    "rows": 16,
+    "first_seen": "2025/5/30",
+    "last_seen": "2025/6/3",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 Mate RS 保时捷设计",
+    "model_norm": "Mate RS 保时捷设计",
+    "rows": 16,
+    "first_seen": "2026-02-02",
+    "last_seen": "2026-04-28",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 麦芒 6",
+    "model_norm": "麦芒 6",
+    "rows": 15,
+    "first_seen": "2026-02-05",
+    "last_seen": "2026/3/13",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 畅享8e",
+    "model_norm": "畅享8e",
+    "rows": 15,
+    "first_seen": "2026-02-12",
+    "last_seen": "2026-04-28",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 nova 8 SE (5G高配版)",
+    "model_norm": "nova 8 SE",
+    "rows": 14,
+    "first_seen": "2026-02-02",
+    "last_seen": "2026-04-10",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 Mate 70 Pro（先锋版）",
+    "model_norm": "Mate 70 Pro",
+    "rows": 14,
+    "first_seen": "2026-02-06",
+    "last_seen": "2026/5/2",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 其他型号",
+    "model_norm": "其他型号",
+    "rows": 13,
+    "first_seen": "2026-02-05",
+    "last_seen": "2026-04-15",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 畅享7S",
+    "model_norm": "畅享7S",
+    "rows": 13,
+    "first_seen": "2026-02-15",
+    "last_seen": "2026-04-30",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Pura 90 Pro",
+    "model_norm": "Pura 90 Pro",
+    "rows": 12,
+    "first_seen": "2026-04-20",
+    "last_seen": "2026-04-29",
+    "memory_unique": 3
+  },
+  {
+    "product_name": "华为 麦芒9",
+    "model_norm": "麦芒9",
+    "rows": 11,
+    "first_seen": "2026-02-01",
+    "last_seen": "2026-04-29",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate X7 典藏版 手写笔套装",
+    "model_norm": "Mate X7 典藏版 手写笔套装",
+    "rows": 11,
+    "first_seen": "2026-02-03",
+    "last_seen": "2026/4/26",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 P50 Pocket 艺术定制版",
+    "model_norm": "P50 Pocket 艺术定制版",
+    "rows": 10,
+    "first_seen": "2026-02-11",
+    "last_seen": "2026/3/25",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 Pura 90 Pro Max",
+    "model_norm": "Pura 90 Pro Max",
+    "rows": 10,
+    "first_seen": "2026-04-28",
+    "last_seen": "2026/5/6",
+    "memory_unique": 4
+  },
+  {
+    "product_name": "华为 畅享7",
+    "model_norm": "畅享7",
+    "rows": 8,
+    "first_seen": "2026-02-08",
+    "last_seen": "2026-04-30",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 12 SE",
+    "model_norm": "nova 12 SE",
+    "rows": 7,
+    "first_seen": "2025/5/2",
+    "last_seen": "2026-04-23",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 Pura 70 Pro+ 乐臻版",
+    "model_norm": "Pura 70 Pro+ 乐臻版",
+    "rows": 6,
+    "first_seen": "2025/10/13",
+    "last_seen": "2026-04-29",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 麦芒4",
+    "model_norm": "麦芒4",
+    "rows": 6,
+    "first_seen": "2026-02-05",
+    "last_seen": "2026-04-20",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 畅享8e (青春版)",
+    "model_norm": "畅享8e",
+    "rows": 6,
+    "first_seen": "2026-02-28",
+    "last_seen": "2026-04-29",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 畅享 90m plus",
+    "model_norm": "畅享 90m plus",
+    "rows": 6,
+    "first_seen": "2026-04-14",
+    "last_seen": "2026/5/9",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 9  保时捷设计",
+    "model_norm": "Mate 9  保时捷设计",
+    "rows": 5,
+    "first_seen": "2026-03-30",
+    "last_seen": "2026-04-26",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 G9 青春版 (P9 青春版)",
+    "model_norm": "G9 青春版",
+    "rows": 4,
+    "first_seen": "2026-02-09",
+    "last_seen": "2026-04-28",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 Mate S",
+    "model_norm": "Mate S",
+    "rows": 3,
+    "first_seen": "2026-02-02",
+    "last_seen": "2026-03-18",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 P8",
+    "model_norm": "P8",
+    "rows": 3,
+    "first_seen": "2026-02-08",
+    "last_seen": "2026-03-18",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 Mate 7",
+    "model_norm": "Mate 7",
+    "rows": 3,
+    "first_seen": "2026-02-11",
+    "last_seen": "2026-04-24",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Ascend P7",
+    "model_norm": "Ascend P7",
+    "rows": 3,
+    "first_seen": "2026-04-09",
+    "last_seen": "2026-04-27",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 Y3 (2018款)",
+    "model_norm": "Y3",
+    "rows": 2,
+    "first_seen": "2025/5/27",
+    "last_seen": "2025/5/5",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 12i",
+    "model_norm": "nova 12i",
+    "rows": 2,
+    "first_seen": "2026-02-26",
+    "last_seen": "2026-04-09",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 畅享6",
+    "model_norm": "畅享6",
+    "rows": 2,
+    "first_seen": "2026-03-25",
+    "last_seen": "2026-04-09",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 Mate 80 Pro Max 风驰版",
+    "model_norm": "Mate 80 Pro Max 风驰版",
+    "rows": 2,
+    "first_seen": "2026-04-02",
+    "last_seen": "2026-04-27",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 P30 Lite",
+    "model_norm": "P30 Lite",
+    "rows": 2,
+    "first_seen": "2026-04-04",
+    "last_seen": "2026-04-18",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova 5T",
+    "model_norm": "nova 5T",
+    "rows": 2,
+    "first_seen": "2026-04-04",
+    "last_seen": "2026-04-24",
+    "memory_unique": 2
+  },
+  {
+    "product_name": "华为 nova Y90",
+    "model_norm": "nova Y90",
+    "rows": 1,
+    "first_seen": "2025/6/8",
+    "last_seen": "2025/6/8",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 P9 Lite",
+    "model_norm": "P9 Lite",
+    "rows": 1,
+    "first_seen": "2026-02-01",
+    "last_seen": "2026-02-01",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 P50 lite E",
+    "model_norm": "P50 lite E",
+    "rows": 1,
+    "first_seen": "2026-04-02",
+    "last_seen": "2026-04-02",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 P8 Max",
+    "model_norm": "P8 Max",
+    "rows": 1,
+    "first_seen": "2026-04-08",
+    "last_seen": "2026-04-08",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 P40 Lite（4G）",
+    "model_norm": "P40 Lite",
+    "rows": 1,
+    "first_seen": "2026-04-24",
+    "last_seen": "2026-04-24",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 pura 90",
+    "model_norm": "pura 90",
+    "rows": 1,
+    "first_seen": "2026-04-25",
+    "last_seen": "2026-04-25",
+    "memory_unique": 1
+  },
+  {
+    "product_name": "华为 G9 Plus",
+    "model_norm": "G9 Plus",
+    "rows": 1,
+    "first_seen": "2026-04-29",
+    "last_seen": "2026-04-29",
+    "memory_unique": 1
+  }
+]

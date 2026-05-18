@@ -1,0 +1,201 @@
+{
+  "_comment1": "iPhone 国行上市价格",
+  "_comment2": "版本：国行、港澳台版、美版、非国行",
+  "_comment3": "用途：作为机型保值率计算的基准",
+  "iPhone X": {
+    "launch_date": "2017-09-12",
+    "launch_price_64GB": 8388,
+    "launch_price_256GB": 9688
+  },
+  "iPhone XR": {
+    "launch_date": "2018-09-12",
+    "launch_price_64GB": 6499,
+    "launch_price_128GB": 6999,
+    "launch_price_256GB": 7899
+  },
+  "iPhone XS": {
+    "launch_date": "2018-09-12",
+    "launch_price_64GB": 8699,
+    "launch_price_256GB": 10099,
+    "launch_price_512GB": 11899
+  },
+  "iPhone XS Max": {
+    "launch_date": "2018-09-12",
+    "launch_price_64GB": 9599,
+    "launch_price_256GB": 10999,
+    "launch_price_512GB": 12799
+  },
+  "iPhone 11": {
+    "launch_date": "2019-09-10",
+    "launch_price_64GB": 5499,
+    "launch_price_128GB": 5999,
+    "launch_price_256GB": 6799
+  },
+  "iPhone 11 Pro": {
+    "launch_date": "2019-09-10",
+    "launch_price_64GB": 8699,
+    "launch_price_256GB": 9999,
+    "launch_price_512GB": 11799
+  },
+  "iPhone 11 Pro Max": {
+    "launch_date": "2019-09-10",
+    "launch_price_64GB": 9599,
+    "launch_price_256GB": 10899,
+    "launch_price_512GB": 12699
+  },
+  "iPhone 12 mini": {
+    "launch_date": "2020-10-14",
+    "launch_price_64GB": 5499,
+    "launch_price_128GB": 5999,
+    "launch_price_256GB": 6799
+  },
+  "iPhone 12": {
+    "launch_date": "2020-10-14",
+    "launch_price_64GB": 6299,
+    "launch_price_128GB": 6799,
+    "launch_price_256GB": 7599
+  },
+  "iPhone 12 Pro": {
+    "launch_date": "2020-10-14",
+    "launch_price_128GB": 8499,
+    "launch_price_256GB": 9299,
+    "launch_price_512GB": 11099
+  },
+  "iPhone 12 Pro Max": {
+    "launch_date": "2020-10-14",
+    "launch_price_128GB": 9299,
+    "launch_price_256GB": 10099,
+    "launch_price_512GB": 11899
+  },
+  "iPhone 13 mini": {
+    "launch_date": "2021-09-15",
+    "launch_price_128GB": 5199,
+    "launch_price_256GB": 5999,
+    "launch_price_512GB": 7599
+  },
+  "iPhone 13": {
+    "launch_date": "2021-09-15",
+    "launch_price_128GB": 5999,
+    "launch_price_256GB": 6799,
+    "launch_price_512GB": 8399
+  },
+  "iPhone 13 Pro": {
+    "launch_date": "2021-09-15",
+    "launch_price_128GB": 7999,
+    "launch_price_256GB": 8799,
+    "launch_price_512GB": 10399,
+    "launch_price_1TB": 11999
+  },
+  "iPhone 13 Pro Max": {
+    "launch_date": "2021-09-15",
+    "launch_price_128GB": 8999,
+    "launch_price_256GB": 9799,
+    "launch_price_512GB": 11399,
+    "launch_price_1TB": 12999
+  },
+  "iPhone 14": {
+    "launch_date": "2022-09-07",
+    "launch_price_128GB": 5999,
+    "launch_price_256GB": 6799,
+    "launch_price_512GB": 8399
+  },
+  "iPhone 14 Plus": {
+    "launch_date": "2022-09-07",
+    "launch_price_128GB": 6999,
+    "launch_price_256GB": 7799,
+    "launch_price_512GB": 9399
+  },
+  "iPhone 14 Pro": {
+    "launch_date": "2022-09-07",
+    "launch_price_128GB": 7999,
+    "launch_price_256GB": 8799,
+    "launch_price_512GB": 10399,
+    "launch_price_1TB": 11999
+  },
+  "iPhone 14 Pro Max": {
+    "launch_date": "2022-09-07",
+    "launch_price_128GB": 8999,
+    "launch_price_256GB": 9799,
+    "launch_price_512GB": 11399,
+    "launch_price_1TB": 12999
+  },
+  "iPhone 15": {
+    "launch_date": "2023-09-12",
+    "launch_price_128GB": 5999,
+    "launch_price_256GB": 6999,
+    "launch_price_512GB": 8999
+  },
+  "iPhone 15 Plus": {
+    "launch_date": "2023-09-12",
+    "launch_price_128GB": 6999,
+    "launch_price_256GB": 7999,
+    "launch_price_512GB": 9999
+  },
+  "iPhone 15 Pro": {
+    "launch_date": "2023-09-12",
+    "launch_price_128GB": 7999,
+    "launch_price_256GB": 8999,
+    "launch_price_512GB": 10999,
+    "launch_price_1TB": 12999
+  },
+  "iPhone 15 Pro Max": {
+    "launch_date": "2023-09-12",
+    "launch_price_256GB": 9999,
+    "launch_price_512GB": 11999,
+    "launch_price_1TB": 13999
+  },
+  "iPhone 16": {
+    "launch_date": "2024-09-10",
+    "launch_price_128GB": 5999,
+    "launch_price_256GB": 6999,
+    "launch_price_512GB": 8999
+  },
+  "iPhone 16 Plus": {
+    "launch_date": "2024-09-10",
+    "launch_price_128GB": 6999,
+    "launch_price_256GB": 7999,
+    "launch_price_512GB": 9999
+  },
+  "iPhone 16 Pro": {
+    "launch_date": "2024-09-10",
+    "launch_price_128GB": 7999,
+    "launch_price_256GB": 8999,
+    "launch_price_512GB": 10999,
+    "launch_price_1TB": 12999
+  },
+  "iPhone 16 Pro Max": {
+    "launch_date": "2024-09-10",
+    "launch_price_256GB": 9999,
+    "launch_price_512GB": 11999,
+    "launch_price_1TB": 13999
+  },
+  "iPhone 16e": {
+    "launch_date": "2025-02-19",
+    "launch_price_128GB": 4499,
+    "launch_price_256GB": 5499,
+    "launch_price_512GB": 7499
+  },
+  "iPhone 17": {
+    "launch_date": "2025-09-10",
+    "launch_price_256GB": 5999,
+    "launch_price_512GB": 7999
+  },
+  "iPhone Air": {
+    "launch_date": "2025-09-10",
+    "launch_price_256GB": 7999,
+    "launch_price_512GB": 9999
+  },
+  "iPhone 17 Pro": {
+    "launch_date": "2025-09-10",
+    "launch_price_256GB": 8999,
+    "launch_price_512GB": 10999,
+    "launch_price_1TB": 12999
+  },
+  "iPhone 17 Pro Max": {
+    "launch_date": "2025-09-10",
+    "launch_price_256GB": 9999,
+    "launch_price_512GB": 11999,
+    "launch_price_1TB": 13999,
+    "launch_price_2TB": 17999
+  }
+}

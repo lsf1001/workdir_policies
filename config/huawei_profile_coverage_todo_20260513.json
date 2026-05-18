@@ -1,0 +1,2319 @@
+{
+  "_comment": "待补齐到华为官方配置文件的机型清单（按数据最早出现时间排序）",
+  "_source_data": "/Users/yxb/Hermes/workdir_policies/output/cleaning_v1.0_20260513_183342/cleaned_data_merged_for_review.parquet",
+  "_base_whitelist": "/Users/yxb/Hermes/workdir_policies/config/huawei_official_memory_whitelist.json",
+  "_pending_model_count": 172,
+  "items": [
+    {
+      "model": "Mate 60 Pro",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/9",
+      "rows": 12389,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+1TB",
+        "12G+256GB",
+        "16G+512GB",
+        "16G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 40 Pro",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/4",
+      "rows": 8484,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB",
+        "8G+512GB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 30 Pro",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/8",
+      "rows": 3667,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB",
+        "8G+512GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pura 70 Pro",
+      "series_guess": "Pura",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/9",
+      "rows": 3378,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+1TB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 60 RS 非凡大师",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/9",
+      "rows": 2961,
+      "memory_observed": [
+        "16G+512GB",
+        "16G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 40E",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/28",
+      "rows": 2282,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pura 70 Pro+",
+      "series_guess": "Pura",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/9",
+      "rows": 2206,
+      "memory_observed": [
+        "16G+512GB",
+        "16G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 50 Pro",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/8",
+      "rows": 2057,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P50 Pro",
+      "series_guess": "P",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/6",
+      "rows": 1806,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+512GB",
+        "8G+128GB",
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 60 Pro+",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/8",
+      "rows": 1633,
+      "memory_observed": [
+        "16G+512GB",
+        "16G+1TB",
+        "12G+512GB",
+        "16G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 70 RS 非凡大师",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/9",
+      "rows": 1164,
+      "memory_observed": [
+        "16G+512GB",
+        "16G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova Flip",
+      "series_guess": "nova",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/9",
+      "rows": 1121,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB",
+        "12G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P50 Pocket",
+      "series_guess": "P",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/7",
+      "rows": 954,
+      "memory_observed": [
+        "8G+256GB",
+        "12G+512GB",
+        "8G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 7 SE",
+      "series_guess": "nova",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/7",
+      "rows": 943,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 9 Pro",
+      "series_guess": "nova",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/6",
+      "rows": 841,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 40 RS保时捷设计",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/2",
+      "rows": 830,
+      "memory_observed": [
+        "8G+256GB",
+        "12G+512GB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P50 E",
+      "series_guess": "P",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/9",
+      "rows": 828,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 12 Pro",
+      "series_guess": "nova",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/4",
+      "rows": 816,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P60 Pro",
+      "series_guess": "P",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/9",
+      "rows": 709,
+      "memory_observed": [
+        "8G+256GB",
+        "12G+512GB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 10 SE",
+      "series_guess": "nova",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/6",
+      "rows": 705,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Nova 11 SE",
+      "series_guess": "其他",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/6",
+      "rows": 525,
+      "memory_observed": [
+        "8G+512GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P40 Pro+",
+      "series_guess": "P",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/28",
+      "rows": 518,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 30E Pro",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/3/8",
+      "rows": 472,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 14",
+      "series_guess": "nova",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/9",
+      "rows": 406,
+      "memory_observed": [
+        "12G+256GB",
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 50E",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/9",
+      "rows": 403,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 10 Pro",
+      "series_guess": "nova",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/9",
+      "rows": 374,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 40E Pro",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/24",
+      "rows": 286,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pura 80 pro+",
+      "series_guess": "Pura",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/8",
+      "rows": 270,
+      "memory_observed": [
+        "16G+1TB",
+        "16G+512GB",
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 50 RS 保时捷设计",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/7",
+      "rows": 255,
+      "memory_observed": [
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 30 RS 保时捷设计",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/5/6",
+      "rows": 242,
+      "memory_observed": [
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 40 Pro+",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/3/5",
+      "rows": 155,
+      "memory_observed": [
+        "8G+256GB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P60 Art",
+      "series_guess": "P",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/13",
+      "rows": 150,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 10z",
+      "series_guess": "nova",
+      "first_seen": "2025/10/1",
+      "last_seen": "2026/4/2",
+      "rows": 143,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P40 Pro",
+      "series_guess": "P",
+      "first_seen": "2025/10/10",
+      "last_seen": "2026/5/3",
+      "rows": 1802,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB",
+        "8G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pura 70 Ultra",
+      "series_guess": "Pura",
+      "first_seen": "2025/10/10",
+      "last_seen": "2026/5/8",
+      "rows": 1457,
+      "memory_observed": [
+        "12G+512GB",
+        "16G+1TB",
+        "16G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 5 Pro",
+      "series_guess": "nova",
+      "first_seen": "2025/10/10",
+      "last_seen": "2026/5/9",
+      "rows": 1267,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 70 Pro+",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/10",
+      "last_seen": "2026/5/8",
+      "rows": 1056,
+      "memory_observed": [
+        "16G+512GB",
+        "16G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P20 Pro",
+      "series_guess": "P",
+      "first_seen": "2025/10/10",
+      "last_seen": "2026/4/28",
+      "rows": 661,
+      "memory_observed": [
+        "6G+128GB",
+        "6G+64GB",
+        "6G+256GB",
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 20 Pro UD",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/10",
+      "last_seen": "2026/4/27",
+      "rows": 523,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 10 Pro",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/10",
+      "last_seen": "2026/4/5",
+      "rows": 351,
+      "memory_observed": [
+        "6G+128GB",
+        "6G+64GB",
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 5i Pro",
+      "series_guess": "nova",
+      "first_seen": "2025/10/10",
+      "last_seen": "2026/4/4",
+      "rows": 269,
+      "memory_observed": [
+        "8G+128GB",
+        "6G+128GB",
+        "8G+256GB",
+        "6G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 6 SE",
+      "series_guess": "nova",
+      "first_seen": "2025/10/10",
+      "last_seen": "2026/4/8",
+      "rows": 261,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB",
+        "6G+128GB",
+        "4G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 14 Pro",
+      "series_guess": "nova",
+      "first_seen": "2025/10/10",
+      "last_seen": "2026/5/8",
+      "rows": 191,
+      "memory_observed": [
+        "12G+256GB",
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 14 Ultra",
+      "series_guess": "nova",
+      "first_seen": "2025/10/10",
+      "last_seen": "2026/5/2",
+      "rows": 121,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB",
+        "12G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 70 Pro",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/11",
+      "last_seen": "2026/4/9",
+      "rows": 2244,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P30 Pro",
+      "series_guess": "P",
+      "first_seen": "2025/10/11",
+      "last_seen": "2026/4/8",
+      "rows": 1712,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB",
+        "4G+128GB",
+        "8G+512GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 80",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/11",
+      "last_seen": "2026/5/7",
+      "rows": 891,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+512GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 70 Pro",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/11",
+      "last_seen": "2026/5/9",
+      "rows": 862,
+      "memory_observed": [
+        "12G+512GB",
+        "16G+512GB",
+        "12G+256GB",
+        "12G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pura 80 Pro",
+      "series_guess": "Pura",
+      "first_seen": "2025/10/11",
+      "last_seen": "2026/5/9",
+      "rows": 536,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB",
+        "12G+1TB",
+        "16G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 12 Ultra",
+      "series_guess": "nova",
+      "first_seen": "2025/10/11",
+      "last_seen": "2026/5/10",
+      "rows": 377,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 8 Pro",
+      "series_guess": "nova",
+      "first_seen": "2025/10/12",
+      "last_seen": "2026/4/8",
+      "rows": 862,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享20 Pro",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/12",
+      "last_seen": "2026/4/26",
+      "rows": 524,
+      "memory_observed": [
+        "6G+128GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 60",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/12",
+      "last_seen": "2026/5/8",
+      "rows": 482,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 8 SE",
+      "series_guess": "nova",
+      "first_seen": "2025/10/12",
+      "last_seen": "2026/5/2",
+      "rows": 373,
+      "memory_observed": [
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 9 SE",
+      "series_guess": "nova",
+      "first_seen": "2025/10/12",
+      "last_seen": "2026/4/28",
+      "rows": 344,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 60 Pro",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/12",
+      "last_seen": "2026/4/9",
+      "rows": 287,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB",
+        "8G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 50",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/13",
+      "last_seen": "2026/4/3",
+      "rows": 586,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 5i",
+      "series_guess": "nova",
+      "first_seen": "2025/10/13",
+      "last_seen": "2026/4/9",
+      "rows": 527,
+      "memory_observed": [
+        "8G+128GB",
+        "6G+128GB",
+        "8G+256GB",
+        "4G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 20 Pro",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/13",
+      "last_seen": "2026/4/6",
+      "rows": 269,
+      "memory_observed": [
+        "6G+128GB",
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享20 Plus",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/13",
+      "last_seen": "2026/2/5",
+      "rows": 223,
+      "memory_observed": [
+        "8G+128GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享10S",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/13",
+      "last_seen": "2026/3/9",
+      "rows": 187,
+      "memory_observed": [
+        "8G+128GB",
+        "6G+128GB",
+        "6G+64GB",
+        "4G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 5z",
+      "series_guess": "nova",
+      "first_seen": "2025/10/13",
+      "last_seen": "2026-04-29",
+      "rows": 84,
+      "memory_observed": [
+        "6G+128GB",
+        "6G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pura 70 Pro+ 乐臻版",
+      "series_guess": "Pura",
+      "first_seen": "2025/10/13",
+      "last_seen": "2026-04-29",
+      "rows": 6,
+      "memory_observed": [
+        "16G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 7 Pro",
+      "series_guess": "nova",
+      "first_seen": "2025/10/14",
+      "last_seen": "2026/5/9",
+      "rows": 1240,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 70 Pro 优享版",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/15",
+      "last_seen": "2026/5/7",
+      "rows": 307,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB",
+        "12G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pura 70乐臻版",
+      "series_guess": "Pura",
+      "first_seen": "2025/10/15",
+      "last_seen": "2026/4/9",
+      "rows": 33,
+      "memory_observed": [
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 70S",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/16",
+      "last_seen": "2026/5/6",
+      "rows": 638,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 20 X",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/16",
+      "last_seen": "2026/4/25",
+      "rows": 473,
+      "memory_observed": [
+        "6G+128GB",
+        "8G+256GB",
+        "6G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 50 pro",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/16",
+      "last_seen": "2026/4/9",
+      "rows": 408,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "pura 80",
+      "series_guess": "其他",
+      "first_seen": "2025/10/17",
+      "last_seen": "2026/5/9",
+      "rows": 766,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB",
+        "12G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 50z",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/17",
+      "last_seen": "2026/4/3",
+      "rows": 205,
+      "memory_observed": [
+        "6G+128GB",
+        "8G+256GB",
+        "6G+256GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 70",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/19",
+      "last_seen": "2026/5/9",
+      "rows": 1246,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 70z",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/19",
+      "last_seen": "2026/4/7",
+      "rows": 140,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 60X",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/2",
+      "last_seen": "2026/5/5",
+      "rows": 1975,
+      "memory_observed": [
+        "8G+512GB",
+        "8G+256GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 11 Ultra",
+      "series_guess": "nova",
+      "first_seen": "2025/10/20",
+      "last_seen": "2026/4/16",
+      "rows": 46,
+      "memory_observed": [
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享20e",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/22",
+      "last_seen": "2026/3/8",
+      "rows": 142,
+      "memory_observed": [
+        "4G+128GB",
+        "6G+128GB",
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 11 Pro",
+      "series_guess": "nova",
+      "first_seen": "2025/10/23",
+      "last_seen": "2026/4/7",
+      "rows": 183,
+      "memory_observed": [
+        "8G+256GB",
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 13 Pro",
+      "series_guess": "nova",
+      "first_seen": "2025/10/24",
+      "last_seen": "2026/5/8",
+      "rows": 347,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB",
+        "12G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 70x 活力版",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/25",
+      "last_seen": "2026/5/5",
+      "rows": 400,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+512GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 7 SE 5G",
+      "series_guess": "nova",
+      "first_seen": "2025/10/25",
+      "last_seen": "2026/4/20",
+      "rows": 82,
+      "memory_observed": [
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 70X",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/29",
+      "last_seen": "2026/4/9",
+      "rows": 499,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+512GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 20 SE",
+      "series_guess": "畅享",
+      "first_seen": "2025/10/7",
+      "last_seen": "2026/4/27",
+      "rows": 345,
+      "memory_observed": [
+        "8G+128GB",
+        "4G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 60 Pro 乐臻版",
+      "series_guess": "Mate",
+      "first_seen": "2025/10/9",
+      "last_seen": "2026/4/6",
+      "rows": 437,
+      "memory_observed": [
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pura 80 ultra",
+      "series_guess": "Pura",
+      "first_seen": "2025/11/12",
+      "last_seen": "2026/5/8",
+      "rows": 133,
+      "memory_observed": [
+        "16G+512GB",
+        "16G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 70 Air",
+      "series_guess": "Mate",
+      "first_seen": "2025/11/15",
+      "last_seen": "2026/5/9",
+      "rows": 310,
+      "memory_observed": [
+        "12G+256GB",
+        "12G+512GB",
+        "16G+256GB",
+        "16G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pocket 2 优享版",
+      "series_guess": "P",
+      "first_seen": "2025/11/17",
+      "last_seen": "2026/4/6",
+      "rows": 51,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享Z",
+      "series_guess": "畅享",
+      "first_seen": "2025/11/2",
+      "last_seen": "2026/4/28",
+      "rows": 75,
+      "memory_observed": [
+        "6G+64GB",
+        "8G+128GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享9",
+      "series_guess": "畅享",
+      "first_seen": "2025/11/22",
+      "last_seen": "2026/4/26",
+      "rows": 271,
+      "memory_observed": [
+        "4G+64GB",
+        "4G+128GB",
+        "3G+32GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 10 青春版",
+      "series_guess": "nova",
+      "first_seen": "2025/11/23",
+      "last_seen": "2026/4/15",
+      "rows": 48,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 60 乐臻版",
+      "series_guess": "Mate",
+      "first_seen": "2025/11/23",
+      "last_seen": "2026/1/8",
+      "rows": 16,
+      "memory_observed": [
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova Flip S",
+      "series_guess": "nova",
+      "first_seen": "2025/11/26",
+      "last_seen": "2026/5/8",
+      "rows": 149,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享9 Plus",
+      "series_guess": "畅享",
+      "first_seen": "2025/11/27",
+      "last_seen": "2026/3/17",
+      "rows": 284,
+      "memory_observed": [
+        "4G+128GB",
+        "6G+128GB",
+        "4G+64GB",
+        "3G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 2 Plus",
+      "series_guess": "nova",
+      "first_seen": "2025/11/30",
+      "last_seen": "2026-04-30",
+      "rows": 84,
+      "memory_observed": [
+        "4G+128GB",
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 7 SE 活力版",
+      "series_guess": "nova",
+      "first_seen": "2025/11/30",
+      "last_seen": "2026/4/9",
+      "rows": 58,
+      "memory_observed": [
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova14 活力版",
+      "series_guess": "nova",
+      "first_seen": "2025/11/5",
+      "last_seen": "2026/4/29",
+      "rows": 65,
+      "memory_observed": [
+        "12G+256GB",
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 4 低配版",
+      "series_guess": "nova",
+      "first_seen": "2025/11/8",
+      "last_seen": "2026/3/17",
+      "rows": 72,
+      "memory_observed": [
+        "6G+128GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享10",
+      "series_guess": "畅享",
+      "first_seen": "2025/12/1",
+      "last_seen": "2026/3/9",
+      "rows": 275,
+      "memory_observed": [
+        "4G+128GB",
+        "6G+128GB",
+        "4G+64GB",
+        "6G+64GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 80",
+      "series_guess": "Mate",
+      "first_seen": "2025/12/12",
+      "last_seen": "2026/5/9",
+      "rows": 1106,
+      "memory_observed": [
+        "16G+512GB",
+        "12G+512GB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 70 pro+",
+      "series_guess": "Mate",
+      "first_seen": "2025/12/12",
+      "last_seen": "2026-04-29",
+      "rows": 18,
+      "memory_observed": [
+        "16G+512GB",
+        "16G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 80 Pro Max",
+      "series_guess": "Mate",
+      "first_seen": "2025/12/13",
+      "last_seen": "2026/5/9",
+      "rows": 585,
+      "memory_observed": [
+        "16G+1TB",
+        "16G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 80 Pro",
+      "series_guess": "Mate",
+      "first_seen": "2025/12/13",
+      "last_seen": "2026/5/9",
+      "rows": 388,
+      "memory_observed": [
+        "12G+512GB",
+        "16G+512GB",
+        "12G+256GB",
+        "16G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate X7",
+      "series_guess": "Mate",
+      "first_seen": "2025/12/14",
+      "last_seen": "2026/5/8",
+      "rows": 1043,
+      "memory_observed": [
+        "16G+512GB",
+        "16G+1TB",
+        "12G+512GB",
+        "20G+1TB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate XTs 非凡大师",
+      "series_guess": "Mate",
+      "first_seen": "2025/12/14",
+      "last_seen": "2026/5/7",
+      "rows": 484,
+      "memory_observed": [
+        "16G+512GB",
+        "16G+1TB",
+        "16G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 40 RS 保时捷设计",
+      "series_guess": "Mate",
+      "first_seen": "2025/12/20",
+      "last_seen": "2026/5/7",
+      "rows": 209,
+      "memory_observed": [
+        "8G+256GB",
+        "12G+512GB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享10 Plus",
+      "series_guess": "畅享",
+      "first_seen": "2025/12/29",
+      "last_seen": "2026/3/9",
+      "rows": 437,
+      "memory_observed": [
+        "6G+128GB",
+        "8G+128GB",
+        "4G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 4e",
+      "series_guess": "nova",
+      "first_seen": "2025/5/11",
+      "last_seen": "2026/5/8",
+      "rows": 211,
+      "memory_observed": [
+        "4G+128GB",
+        "6G+128GB",
+        "6G+256GB",
+        "8G+512GB",
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 3e",
+      "series_guess": "nova",
+      "first_seen": "2025/5/11",
+      "last_seen": "2026/4/30",
+      "rows": 85,
+      "memory_observed": [
+        "4G+128GB",
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "麦芒8",
+      "series_guess": "麦芒",
+      "first_seen": "2025/5/11",
+      "last_seen": "2026/1/14",
+      "rows": 34,
+      "memory_observed": [
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 3i",
+      "series_guess": "nova",
+      "first_seen": "2025/5/15",
+      "last_seen": "2026-04-30",
+      "rows": 125,
+      "memory_observed": [
+        "4G+128GB",
+        "6G+128GB",
+        "6G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享20",
+      "series_guess": "畅享",
+      "first_seen": "2025/5/17",
+      "last_seen": "2026-04-29",
+      "rows": 202,
+      "memory_observed": [
+        "4G+128GB",
+        "6G+128GB",
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 7 5G",
+      "series_guess": "nova",
+      "first_seen": "2025/5/2",
+      "last_seen": "2026/4/13",
+      "rows": 18,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 12 SE",
+      "series_guess": "nova",
+      "first_seen": "2025/5/2",
+      "last_seen": "2026-04-23",
+      "rows": 7,
+      "memory_observed": [
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Y3",
+      "series_guess": "其他",
+      "first_seen": "2025/5/27",
+      "last_seen": "2025/5/5",
+      "rows": 2,
+      "memory_observed": [
+        "4G+64GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova",
+      "series_guess": "nova",
+      "first_seen": "2025/5/30",
+      "last_seen": "2026/4/29",
+      "rows": 90,
+      "memory_observed": [
+        "4G+64GB",
+        "3G+32GB",
+        "8G+256GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate",
+      "series_guess": "Mate",
+      "first_seen": "2025/5/30",
+      "last_seen": "2025/6/3",
+      "rows": 16,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB",
+        "12G+1TB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 MAX",
+      "series_guess": "畅享",
+      "first_seen": "2025/5/4",
+      "last_seen": "2026-04-30",
+      "rows": 158,
+      "memory_observed": [
+        "4G+128GB",
+        "6G+128GB",
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 2s",
+      "series_guess": "nova",
+      "first_seen": "2025/5/5",
+      "last_seen": "2026-04-30",
+      "rows": 194,
+      "memory_observed": [
+        "6G+128GB",
+        "4G+64GB",
+        "6G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova Y90",
+      "series_guess": "nova",
+      "first_seen": "2025/6/8",
+      "last_seen": "2025/6/8",
+      "rows": 1,
+      "memory_observed": [
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P10 Plus",
+      "series_guess": "P",
+      "first_seen": "2025/7/8",
+      "last_seen": "2026-04-30",
+      "rows": 158,
+      "memory_observed": [
+        "6G+128GB",
+        "6G+256GB",
+        "6G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 80 RS 非凡大师",
+      "series_guess": "Mate",
+      "first_seen": "2026-02-01",
+      "last_seen": "2026/5/9",
+      "rows": 599,
+      "memory_observed": [
+        "20G+512GB",
+        "20G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 15 Pro",
+      "series_guess": "nova",
+      "first_seen": "2026-02-01",
+      "last_seen": "2026/5/5",
+      "rows": 150,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 15 Ultra",
+      "series_guess": "nova",
+      "first_seen": "2026-02-01",
+      "last_seen": "2026/5/7",
+      "rows": 103,
+      "memory_observed": [
+        "12G+512GB",
+        "12G+256GB",
+        "12G+1TB",
+        "16G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "麦芒9",
+      "series_guess": "麦芒",
+      "first_seen": "2026-02-01",
+      "last_seen": "2026/3/15",
+      "rows": 81,
+      "memory_observed": [
+        "6G+128GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 9S",
+      "series_guess": "畅享",
+      "first_seen": "2026-02-01",
+      "last_seen": "2026-04-30",
+      "rows": 73,
+      "memory_observed": [
+        "4G+128GB",
+        "6G+64GB",
+        "4G+64GB",
+        "3G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P9 Plus",
+      "series_guess": "P",
+      "first_seen": "2026-02-01",
+      "last_seen": "2026-04-30",
+      "rows": 68,
+      "memory_observed": [
+        "4G+128GB",
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 9 Pro",
+      "series_guess": "Mate",
+      "first_seen": "2026-02-01",
+      "last_seen": "2026-04-30",
+      "rows": 40,
+      "memory_observed": [
+        "4G+64GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "麦芒 7",
+      "series_guess": "麦芒",
+      "first_seen": "2026-02-01",
+      "last_seen": "2026-04-30",
+      "rows": 33,
+      "memory_observed": [
+        "6G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P9 Lite",
+      "series_guess": "P",
+      "first_seen": "2026-02-01",
+      "last_seen": "2026-02-01",
+      "rows": 1,
+      "memory_observed": [
+        "3G+16GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 15",
+      "series_guess": "nova",
+      "first_seen": "2026-02-02",
+      "last_seen": "2026/5/8",
+      "rows": 249,
+      "memory_observed": [
+        "12G+256GB",
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享10e",
+      "series_guess": "畅享",
+      "first_seen": "2026-02-02",
+      "last_seen": "2026/3/9",
+      "rows": 166,
+      "memory_observed": [
+        "4G+128GB",
+        "4G+64GB",
+        "6G+128GB",
+        "6G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享8 Plus",
+      "series_guess": "畅享",
+      "first_seen": "2026-02-02",
+      "last_seen": "2026-04-30",
+      "rows": 57,
+      "memory_observed": [
+        "4G+128GB",
+        "4G+64GB",
+        "6G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享8",
+      "series_guess": "畅享",
+      "first_seen": "2026-02-02",
+      "last_seen": "2026-04-30",
+      "rows": 55,
+      "memory_observed": [
+        "4G+64GB",
+        "3G+32GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 20 RS 保时捷版设计",
+      "series_guess": "Mate",
+      "first_seen": "2026-02-02",
+      "last_seen": "2026-04-28",
+      "rows": 35,
+      "memory_observed": [
+        "8G+512GB",
+        "8G+256GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate RS 保时捷设计",
+      "series_guess": "Mate",
+      "first_seen": "2026-02-02",
+      "last_seen": "2026-04-28",
+      "rows": 16,
+      "memory_observed": [
+        "6G+256GB",
+        "6G+512GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate S",
+      "series_guess": "Mate",
+      "first_seen": "2026-02-02",
+      "last_seen": "2026-03-18",
+      "rows": 3,
+      "memory_observed": [
+        "3G+64GB",
+        "3G+32GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 70X 尊享版",
+      "series_guess": "畅享",
+      "first_seen": "2026-02-03",
+      "last_seen": "2026/4/7",
+      "rows": 169,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P9",
+      "series_guess": "P",
+      "first_seen": "2026-02-03",
+      "last_seen": "2026-04-30",
+      "rows": 62,
+      "memory_observed": [
+        "64G+64GB",
+        "32G+32GB",
+        "3G+32GB",
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 8",
+      "series_guess": "Mate",
+      "first_seen": "2026-02-03",
+      "last_seen": "2026-04-29",
+      "rows": 40,
+      "memory_observed": [
+        "4G+128GB",
+        "3G+32GB",
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 10 保时捷设计",
+      "series_guess": "Mate",
+      "first_seen": "2026-02-03",
+      "last_seen": "2026-04-25",
+      "rows": 20,
+      "memory_observed": [
+        "6G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pocket 2 艺术定制版",
+      "series_guess": "P",
+      "first_seen": "2026-02-03",
+      "last_seen": "2026/5/7",
+      "rows": 17,
+      "memory_observed": [
+        "16G+1TB",
+        "16G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate X7 典藏版 手写笔套装",
+      "series_guess": "Mate",
+      "first_seen": "2026-02-03",
+      "last_seen": "2026/4/26",
+      "rows": 11,
+      "memory_observed": [
+        "20G+1TB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 9e",
+      "series_guess": "畅享",
+      "first_seen": "2026-02-04",
+      "last_seen": "2026-04-30",
+      "rows": 29,
+      "memory_observed": [
+        "3G+64GB",
+        "3G+32GB",
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "麦芒 6",
+      "series_guess": "麦芒",
+      "first_seen": "2026-02-05",
+      "last_seen": "2026/3/13",
+      "rows": 15,
+      "memory_observed": [
+        "4G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "其他型号",
+      "series_guess": "其他",
+      "first_seen": "2026-02-05",
+      "last_seen": "2026-04-15",
+      "rows": 13,
+      "memory_observed": [],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "麦芒4",
+      "series_guess": "麦芒",
+      "first_seen": "2026-02-05",
+      "last_seen": "2026-04-20",
+      "rows": 6,
+      "memory_observed": [
+        "3G+32GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "麦芒5",
+      "series_guess": "麦芒",
+      "first_seen": "2026-02-08",
+      "last_seen": "2026-04-27",
+      "rows": 34,
+      "memory_observed": [
+        "4G+32GB",
+        "4G+64GB",
+        "3G+32GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享7",
+      "series_guess": "畅享",
+      "first_seen": "2026-02-08",
+      "last_seen": "2026-04-30",
+      "rows": 8,
+      "memory_observed": [
+        "4G+64GB",
+        "3G+32GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P8",
+      "series_guess": "P",
+      "first_seen": "2026-02-08",
+      "last_seen": "2026-03-18",
+      "rows": 3,
+      "memory_observed": [
+        "3G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "G9 青春版",
+      "series_guess": "其他",
+      "first_seen": "2026-02-09",
+      "last_seen": "2026-04-28",
+      "rows": 4,
+      "memory_observed": [
+        "3G+16GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P50 Pocket 艺术定制版",
+      "series_guess": "P",
+      "first_seen": "2026-02-11",
+      "last_seen": "2026/3/25",
+      "rows": 10,
+      "memory_observed": [
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 7",
+      "series_guess": "Mate",
+      "first_seen": "2026-02-11",
+      "last_seen": "2026-04-24",
+      "rows": 3,
+      "memory_observed": [
+        "4G+32GB",
+        "2G+16GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享7 Plus",
+      "series_guess": "畅享",
+      "first_seen": "2026-02-12",
+      "last_seen": "2026-04-30",
+      "rows": 32,
+      "memory_observed": [
+        "4G+64GB",
+        "3G+32GB",
+        "6G+64GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享8e",
+      "series_guess": "畅享",
+      "first_seen": "2026-02-12",
+      "last_seen": "2026-04-29",
+      "rows": 21,
+      "memory_observed": [
+        "3G+32GB",
+        "2G+32GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享7S",
+      "series_guess": "畅享",
+      "first_seen": "2026-02-15",
+      "last_seen": "2026-04-30",
+      "rows": 13,
+      "memory_observed": [
+        "4G+64GB",
+        "3G+32GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 12i",
+      "series_guess": "nova",
+      "first_seen": "2026-02-26",
+      "last_seen": "2026-04-09",
+      "rows": 2,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享6",
+      "series_guess": "畅享",
+      "first_seen": "2026-03-25",
+      "last_seen": "2026-04-09",
+      "rows": 2,
+      "memory_observed": [
+        "32G+32GB",
+        "3G+16GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 90 Plus",
+      "series_guess": "畅享",
+      "first_seen": "2026-03-27",
+      "last_seen": "2026/5/5",
+      "rows": 34,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 90 Pro Max",
+      "series_guess": "畅享",
+      "first_seen": "2026-03-29",
+      "last_seen": "2026/5/9",
+      "rows": 199,
+      "memory_observed": [
+        "8G+256GB",
+        "8G+512GB",
+        "8G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 9  保时捷设计",
+      "series_guess": "Mate",
+      "first_seen": "2026-03-30",
+      "last_seen": "2026-04-26",
+      "rows": 5,
+      "memory_observed": [
+        "6G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Mate 80 Pro Max 风驰版",
+      "series_guess": "Mate",
+      "first_seen": "2026-04-02",
+      "last_seen": "2026-04-27",
+      "rows": 2,
+      "memory_observed": [
+        "16G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P50 lite E",
+      "series_guess": "P",
+      "first_seen": "2026-04-02",
+      "last_seen": "2026-04-02",
+      "rows": 1,
+      "memory_observed": [
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "nova 5T",
+      "series_guess": "nova",
+      "first_seen": "2026-04-04",
+      "last_seen": "2026-04-24",
+      "rows": 2,
+      "memory_observed": [
+        "8G+128GB",
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P30 Lite",
+      "series_guess": "P",
+      "first_seen": "2026-04-04",
+      "last_seen": "2026-04-18",
+      "rows": 2,
+      "memory_observed": [
+        "6G+128GB",
+        "4G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P8 Max",
+      "series_guess": "P",
+      "first_seen": "2026-04-08",
+      "last_seen": "2026-04-08",
+      "rows": 1,
+      "memory_observed": [
+        "3G+32GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Ascend P7",
+      "series_guess": "其他",
+      "first_seen": "2026-04-09",
+      "last_seen": "2026-04-27",
+      "rows": 3,
+      "memory_observed": [
+        "2G+16GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "畅享 90m plus",
+      "series_guess": "畅享",
+      "first_seen": "2026-04-14",
+      "last_seen": "2026/5/9",
+      "rows": 6,
+      "memory_observed": [
+        "8G+128GB",
+        "8G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pura 90 Pro",
+      "series_guess": "Pura",
+      "first_seen": "2026-04-20",
+      "last_seen": "2026-04-29",
+      "rows": 12,
+      "memory_observed": [
+        "12G+256GB",
+        "12G+512GB",
+        "16G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "P40 Lite",
+      "series_guess": "P",
+      "first_seen": "2026-04-24",
+      "last_seen": "2026-04-24",
+      "rows": 1,
+      "memory_observed": [
+        "6G+128GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pura X Max",
+      "series_guess": "Pura",
+      "first_seen": "2026-04-25",
+      "last_seen": "2026/5/9",
+      "rows": 66,
+      "memory_observed": [
+        "16G+512GB",
+        "16G+1TB",
+        "12G+512GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "pura 90",
+      "series_guess": "其他",
+      "first_seen": "2026-04-25",
+      "last_seen": "2026-04-25",
+      "rows": 1,
+      "memory_observed": [
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "Pura 90 Pro Max",
+      "series_guess": "Pura",
+      "first_seen": "2026-04-28",
+      "last_seen": "2026/5/6",
+      "rows": 10,
+      "memory_observed": [
+        "12G+512GB",
+        "16G+512GB",
+        "16G+1TB",
+        "12G+256GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    },
+    {
+      "model": "G9 Plus",
+      "series_guess": "其他",
+      "first_seen": "2026-04-29",
+      "last_seen": "2026-04-29",
+      "rows": 1,
+      "memory_observed": [
+        "3G+32GB"
+      ],
+      "status": "pending_verify",
+      "official_memory_options": []
+    }
+  ]
+}

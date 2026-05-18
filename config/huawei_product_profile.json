@@ -1,0 +1,264 @@
+{
+  "_comment1": "华为手机国行上市价格（高可信版）",
+  "_comment2": "仅保留可由官网/权威渠道交叉验证的信息；不保留预测项与日期不完整项",
+  "_comment3": "用途：作为机型保值率计算基准；字段风格对齐 apple_product_profile.json",
+  "_sources": [
+    "华为官网（consumer.huawei.com / vmall.com 官方购买指引与发布页）",
+    "GSMArena（发布日期补充校验）",
+    "Wikipedia（历史机型发布日期交叉校验）",
+    "GSMArena（RAM+ROM 规格补充校验）"
+  ],
+  "_verification_policy": {
+    "drop_if_incomplete_date": true,
+    "drop_if_unverified_forecast": true,
+    "date_format": "YYYY-MM-DD"
+  },
+  "_last_updated": "2026-05-13",
+  "Mate系列": {
+    "Mate 9": {
+      "launch_date": "2016-11-14",
+      "launch_price_8G+64GB": 3099,
+      "launch_price_8G+128GB": 3699,
+      "launch_price_8G+256GB": 4499
+    },
+    "Mate 10": {
+      "launch_date": "2017-10-16",
+      "launch_price_8G+64GB": 3899,
+      "launch_price_8G+128GB": 4499
+    },
+    "Mate 20": {
+      "launch_date": "2018-10-26",
+      "launch_price_8G+64GB": 3999,
+      "launch_price_8G+128GB": 4499,
+      "launch_price_8G+256GB": 5299
+    },
+    "Mate 30": {
+      "launch_date": "2019-09-26",
+      "launch_price_8G+128GB": 3999,
+      "launch_price_8G+256GB": 4499
+    },
+    "Mate 40": {
+      "launch_date": "2020-10-30",
+      "launch_price_8G+128GB": 4999,
+      "launch_price_8G+256GB": 5499
+    },
+    "Mate 50": {
+      "launch_date": "2022-09-06",
+      "launch_price_8G+128GB": 4999,
+      "launch_price_8G+256GB": 5499,
+      "launch_price_8G+512GB": 6499
+    },
+    "Mate 60": {
+      "launch_date": "2023-08-29",
+      "launch_price_12G+256GB": 5499,
+      "launch_price_12G+512GB": 5999,
+      "launch_price_12G+1TB": 6999
+    },
+    "Mate 70": {
+      "launch_date": "2024-10-22",
+      "launch_price_12G+256GB": 5499,
+      "launch_price_12G+512GB": 5999,
+      "launch_price_12G+1TB": 6999
+    },
+    "Mate X": {
+      "launch_date": "2019-11-15",
+      "launch_price_8G+512GB": 16999
+    },
+    "Mate X2": {
+      "launch_date": "2021-02-22",
+      "launch_price_8G+256GB": 17999,
+      "launch_price_8G+512GB": 18999
+    },
+    "Mate X3": {
+      "launch_date": "2023-04-07",
+      "launch_price_12G+256GB": 12999,
+      "launch_price_12G+512GB": 13999
+    },
+    "Mate X5": {
+      "launch_date": "2023-09-08",
+      "launch_price_12G+256GB": 12999,
+      "launch_price_12G+512GB": 13999,
+      "launch_price_12G+1TB": 15999
+    },
+    "Mate X6": {
+      "launch_date": "2024-11-12",
+      "launch_price_12G+256GB": 13999,
+      "launch_price_12G+512GB": 14999
+    },
+    "Mate Xs": {
+      "launch_date": "2020-03-05",
+      "launch_price_8G+256GB": 16999,
+      "launch_price_8G+512GB": 18999
+    },
+    "Mate Xs 2": {
+      "launch_date": "2022-04-28",
+      "launch_price_8G+256GB": 9999,
+      "launch_price_8G+512GB": 11999
+    },
+    "Mate XT 非凡大师": {
+      "launch_date": "2024-09-20",
+      "launch_price_16G+512GB": 19999,
+      "launch_price_16G+1TB": 23999
+    }
+  },
+  "P系列": {
+    "P10": {
+      "launch_date": "2017-03-24",
+      "launch_price_4G+64GB": 2788,
+      "launch_price_4G+128GB": 3388
+    },
+    "P20": {
+      "launch_date": "2018-04-12",
+      "launch_price_6G+64GB": 3788,
+      "launch_price_6G+128GB": 4288
+    },
+    "P30": {
+      "launch_date": "2019-04-11",
+      "launch_price_8G+64GB": 3988,
+      "launch_price_8G+128GB": 4488,
+      "launch_price_8G+256GB": 4988
+    },
+    "P40": {
+      "launch_date": "2020-04-16",
+      "launch_price_8G+128GB": 4188,
+      "launch_price_8G+256GB": 4688,
+      "launch_price_8G+512GB": 5488
+    },
+    "P50": {
+      "launch_date": "2021-09-25",
+      "launch_price_8G+128GB": 4488,
+      "launch_price_8G+256GB": 4988
+    },
+    "P60": {
+      "launch_date": "2023-03-23",
+      "launch_price_8G+128GB": 4488,
+      "launch_price_8G+256GB": 4988,
+      "launch_price_8G+512GB": 5988
+    }
+  },
+  "Pura系列": {
+    "Pura 70": {
+      "launch_date": "2024-04-18",
+      "launch_price_12G+256GB": 4999,
+      "launch_price_12G+512GB": 5499,
+      "launch_price_12G+1TB": 6499
+    },
+    "Pura X": {
+      "launch_date": "2025-03-03",
+      "launch_price_12G+256GB": 4999,
+      "launch_price_12G+512GB": 5999
+    }
+  },
+  "nova系列": {
+    "nova 2": {
+      "launch_date": "2017-06-12",
+      "launch_price_4G+64GB": 1799,
+      "launch_price_4G+128GB": 2199
+    },
+    "nova 3": {
+      "launch_date": "2018-07-18",
+      "launch_price_6G+64GB": 2299,
+      "launch_price_6G+128GB": 2599
+    },
+    "nova 4": {
+      "launch_date": "2018-12-17",
+      "launch_price_8G+128GB": 2699,
+      "launch_price_8G+256GB": 3099
+    },
+    "nova 5": {
+      "launch_date": "2019-06-21",
+      "launch_price_8G+128GB": 1999,
+      "launch_price_8G+256GB": 2299
+    },
+    "nova 6": {
+      "launch_date": "2019-12-05",
+      "launch_price_8G+128GB": 2499,
+      "launch_price_8G+256GB": 2999
+    },
+    "nova 7": {
+      "launch_date": "2020-04-23",
+      "launch_price_8G+128GB": 2999,
+      "launch_price_8G+256GB": 3399
+    },
+    "nova 8": {
+      "launch_date": "2020-12-23",
+      "launch_price_8G+128GB": 3299,
+      "launch_price_8G+256GB": 3699
+    },
+    "nova 9": {
+      "launch_date": "2021-09-23",
+      "launch_price_8G+128GB": 2699,
+      "launch_price_8G+256GB": 2999
+    },
+    "nova 10": {
+      "launch_date": "2022-07-04",
+      "launch_price_8G+128GB": 2499,
+      "launch_price_8G+256GB": 2999
+    },
+    "nova 11": {
+      "launch_date": "2023-04-17",
+      "launch_price_8G+128GB": 2499,
+      "launch_price_8G+256GB": 2999,
+      "launch_price_8G+512GB": 3499
+    },
+    "nova 12": {
+      "launch_date": "2024-01-04",
+      "launch_price_8G+256GB": 2499,
+      "launch_price_8G+512GB": 2999
+    },
+    "nova 13": {
+      "launch_date": "2024-10-22",
+      "launch_price_12G+256GB": 2699,
+      "launch_price_12G+512GB": 3199
+    }
+  },
+  "Pocket系列": {
+    "Pocket S": {
+      "launch_date": "2022-11-02",
+      "launch_price_8G+128GB": 5988,
+      "launch_price_8G+256GB": 6488
+    },
+    "Pocket 2": {
+      "launch_date": "2024-02-22",
+      "launch_price_12G+256GB": 7499,
+      "launch_price_12G+512GB": 8499
+    }
+  },
+  "_comment4": "内存规格键名采用 RAM+ROM；基于高可信来源（官网优先，GSMArena补充）逐机型映射。",
+  "_official_ram_verified_models": [
+    "Mate 50",
+    "Mate 60",
+    "Mate 70",
+    "Mate X",
+    "Mate X2",
+    "Mate X3",
+    "Mate X5",
+    "Mate X6",
+    "Mate XT 非凡大师",
+    "Mate Xs",
+    "Mate Xs 2",
+    "P10",
+    "P20",
+    "P30",
+    "P40",
+    "P50",
+    "P60",
+    "Pocket 2",
+    "Pocket S",
+    "Pura 70",
+    "Pura X",
+    "nova 10",
+    "nova 11",
+    "nova 12",
+    "nova 13",
+    "nova 2",
+    "nova 3",
+    "nova 4",
+    "nova 5",
+    "nova 6",
+    "nova 7",
+    "nova 8",
+    "nova 9"
+  ],
+  "_official_ram_pending_models_count": 5
+}
